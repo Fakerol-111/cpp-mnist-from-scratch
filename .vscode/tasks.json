@@ -1,0 +1,32 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "type": "cppbuild",
+            "label": "C/C++: g++.exe 生成活动文件",
+            "command": "C:\\mingw64\\bin\\g++.exe",
+            "args": [
+                "-fdiagnostics-color=always",
+                "-g",
+                // 👇 使用 ${workspaceFolder} 指向项目根目录
+                "${workspaceFolder}/src/mnistloader.cpp",
+                "${workspaceFolder}/src/matrix.cpp",
+                "${workspaceFolder}/src/activation.cpp",
+                "${workspaceFolder}/src/densyLayer.cpp",
+                "${workspaceFolder}/src/network.cpp",
+                "${workspaceFolder}/main.cpp",
+                "-o",
+                "${workspaceFolder}/main.exe"
+            ],
+            "options": {
+                // 👇 工作目录也设为项目根目录
+                "cwd": "${workspaceFolder}"
+            },
+            "problemMatcher": [
+                "$gcc"
+            ],
+            "group": "build",
+            "detail": "编译器：C:\\mingw64\\bin\\g++.exe"
+        }
+    ]
+}
